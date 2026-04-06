@@ -1,4 +1,3 @@
-# products/models.py
 from sqlalchemy import ForeignKey, Column, String, Integer, Numeric, Boolean, Text, DateTime
 from sqlalchemy.orm import relationship
 from database import Base
